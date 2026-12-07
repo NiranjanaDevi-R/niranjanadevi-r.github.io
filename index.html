@@ -9,189 +9,310 @@
   <meta property="og:description" content="AI Videos · Tamil Voice-Over · Websites · Posters · AI Video Editing">
   <meta property="og:image" content="https://niranjanadevi-r.github.io/niranjana.jpg">
   <meta property="og:url" content="https://niranjanadevi-r.github.io">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23E07B4F'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%231E1B18' font-family='Georgia' font-weight='700'>N</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23FBF6EA'/><text x='50' y='72' font-size='70' text-anchor='middle' fill='%23C8643B' font-family='cursive' font-weight='700'>N</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&family=Kavivanar&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Nunito:wght@400;600;700&family=Kavivanar&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-  <!-- Background: faint Tamil calligraphy + twinkling glitter -->
-  <div class="bg-tamil" aria-hidden="true">
-    <span style="top:6%;left:-4%;font-size:220px">தமிழ்</span>
-    <span style="top:24%;right:-6%;font-size:180px">கனவு</span>
-    <span style="top:44%;left:6%;font-size:160px">படைப்பு</span>
-    <span style="top:62%;right:2%;font-size:200px">குரல்</span>
-    <span style="top:80%;left:-2%;font-size:190px">கலை</span>
-    <span style="top:93%;right:10%;font-size:150px">வளர்ச்சி</span>
-  </div>
-  <div class="glitter" aria-hidden="true"></div>
+  <!-- Page-flip overlay used when jumping between sections -->
+  <div class="flip" aria-hidden="true"></div>
 
-  <header class="nav">
-    <a href="#top" class="logo">Niranjana<span>.</span></a>
-    <nav class="links">
-      <a href="#services">Services</a>
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn-small" href="#contact">Let's talk</a>
-  </header>
+  <!-- Index tabs -->
+  <nav class="tabs" aria-label="Sections">
+    <a href="#home" class="tab t-home">Home</a>
+    <a href="#services" class="tab t-services">Services</a>
+    <a href="#work" class="tab t-work">Work</a>
+    <a href="#about" class="tab t-about">About</a>
+    <a href="#journey" class="tab t-journey">Journey</a>
+    <a href="#contact" class="tab t-contact">Contact</a>
+  </nav>
 
-  <main id="top">
-    <!-- HERO -->
-    <section class="hero">
+  <main class="notebook">
+
+    <!-- PAGE 1: COVER -->
+    <section id="home" class="page hero">
+      <span class="doodle tamil d1" aria-hidden="true">தமிழ்</span>
+      <svg class="doodle coffee" viewBox="0 0 200 200" aria-hidden="true">
+        <path d="M100 18c45 2 80 37 80 82s-36 82-81 81S18 144 19 99 56 16 100 18Z" fill="none" stroke="#8B5A2B" stroke-width="9" opacity=".16"/>
+        <path d="M100 30c38 1 68 32 68 70s-30 70-69 69-68-31-67-70 30-70 68-69Z" fill="none" stroke="#8B5A2B" stroke-width="3" opacity=".12"/>
+        <path d="M168 60c6 10 9 22 9 35" stroke="#8B5A2B" stroke-width="12" opacity=".1" fill="none" stroke-linecap="round"/>
+      </svg>
+
       <div class="hero-text">
-        <p class="eyebrow">Creator · Coimbatore</p>
-        <h1>Niranjana Devi R</h1>
-        <p class="roles">AI Videos · Tamil Voice-Over · Websites · Posters</p>
-        <p class="lead">I help people and small businesses share their story, with videos made using AI, a warm Tamil voice, posters that stand out, and websites that are simple to use.</p>
+        <p class="greet snap" data-lines="1">hi there, I'm</p>
+        <h1 class="hand snap" data-lines="3">Niranjana Devi R
+          <svg class="scribble" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 80 4, 160 22, 240 10 S 360 6, 396 14"/></svg>
+        </h1>
+        <p class="roles snap">AI Videos · Tamil Voice-Over · Websites · Posters</p>
+        <p class="lead snap">I help people and small businesses share their story, with <mark>videos made using AI</mark>, a <mark>warm Tamil voice</mark>, posters that stand out, and websites that are simple to use.</p>
         <div class="cta">
           <a class="btn" href="#contact">Let's work together</a>
-          <a class="btn btn-ghost" href="#services">See my services</a>
+          <a class="btn ghost" href="#services">See my services</a>
         </div>
       </div>
-      <div class="hero-photo">
-        <span class="tamil" aria-hidden="true">தமிழ்</span>
-        <div class="blob-wrap">
-          <div class="blob" aria-hidden="true"></div>
-          <img src="niranjana.jpg" alt="Niranjana Devi R" width="800" height="1000">
+
+      <div class="hello" aria-hidden="true">
+        <div class="hello-note">
+          <span class="tape tl"></span>
+          <span class="vanakkam">வணக்கம்!</span>
+          <span class="hello-sub">welcome to my notebook</span>
         </div>
-        <span class="tag t1">🎙️ Tamil Voice</span>
-        <span class="tag t2">🎬 AI Videos</span>
-        <span class="tag t3">💻 Websites</span>
+        <div class="kit">
+          <figure><svg viewBox="0 0 60 50"><rect x="4" y="16" width="52" height="30" rx="4"/><path d="M4 16 L10 4 L56 8 L52 16 M18 6 L22 14 M30 6 L34 15 M42 7 L46 15"/><path d="M24 24 L36 31 L24 38 Z"/></svg><figcaption>videos</figcaption></figure>
+          <figure><svg viewBox="0 0 40 60"><rect x="12" y="4" width="16" height="30" rx="8"/><path d="M6 28a14 14 0 0 0 28 0M20 42v12M12 56h16"/></svg><figcaption>voice</figcaption></figure>
+          <figure><svg viewBox="0 0 64 50"><rect x="8" y="4" width="48" height="32" rx="3"/><path d="M2 44 H62 L56 36 H8 Z M24 14 l-6 6 6 6 M40 14 l6 6 -6 6 M34 12 l-4 16"/></svg><figcaption>websites</figcaption></figure>
+          <figure><svg viewBox="0 0 50 60"><rect x="6" y="4" width="38" height="52" rx="2"/><circle cx="19" cy="18" r="5"/><path d="M6 44 L18 32 L28 40 L34 34 L44 44 M14 50 H36"/></svg><figcaption>posters</figcaption></figure>
+        </div>
       </div>
+
+      <div class="doodle note-arrow hand" aria-hidden="true">
+        creator · Coimbatore
+        <svg viewBox="0 0 120 60"><path d="M6 10 C 40 50, 80 50, 110 22 M110 22 l-14 2 M110 22 l-2 14"/></svg>
+      </div>
+      <svg class="doodle star s1" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L24 16 L37 16 L26 24 L30 37 L20 29 L10 37 L14 24 L3 16 L16 16 Z"/></svg>
+      <svg class="doodle mic" viewBox="0 0 40 60" aria-hidden="true"><rect x="12" y="4" width="16" height="30" rx="8"/><path d="M6 28a14 14 0 0 0 28 0M20 42v12M12 56h16"/></svg>
+      <svg class="doodle play" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="20"/><path d="M20 16 L34 25 L20 34 Z"/></svg>
     </section>
 
-    <!-- SERVICES -->
-    <section id="services" class="section">
-      <p class="eyebrow">What I do</p>
-      <h2>Services</h2>
-      <div class="cards">
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/></svg></div>
-          <h3>AI Video Creation</h3>
+    <!-- PAGE 2: SERVICES -->
+    <section id="services" class="page">
+      <span class="doodle tamil d2" aria-hidden="true">கனவு</span>
+      <h2 class="hand">What I do
+        <svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 70 22, 150 4, 220 14 S 280 16, 296 10"/></svg>
+      </h2>
+      <div class="notes">
+        <article class="sticky yellow">
+          <span class="pin"></span>
+          <h3 class="hand">🎬 AI Video Creation</h3>
           <p>Reels, ads and explainer videos made with AI, from the first idea and script to the finished video.</p>
         </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg></div>
-          <h3>Tamil Voice-Over</h3>
+        <article class="sticky pink">
+          <span class="pin"></span>
+          <h3 class="hand">🎙️ Tamil Voice-Over</h3>
           <p>A clear, expressive Tamil voice for reels, ads, explainers and announcements, from a 7-time elocution winner.</p>
         </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M8 9l-2 1.5L8 12M16 9l2 1.5L16 12"/></svg></div>
-          <h3>Website Development</h3>
+        <article class="sticky mint">
+          <span class="pin"></span>
+          <h3 class="hand">💻 Website Development</h3>
           <p>Fast, mobile-friendly websites that show off your work and make it easy for people to reach you.</p>
         </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m4 17 5-5 4 4 2-2 5 5"/></svg></div>
-          <h3>Poster Design</h3>
+        <article class="sticky blue">
+          <span class="pin"></span>
+          <h3 class="hand">🖼️ Poster Design</h3>
           <p>Posters for social media, offers, events and announcements, designed to make people stop and read.</p>
         </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="3"/><circle cx="6" cy="17" r="3"/><path d="M8.5 8.5 20 18M8.5 15.5 20 6"/></svg></div>
-          <h3>AI Video Editing</h3>
+        <article class="sticky peach">
+          <span class="pin"></span>
+          <h3 class="hand">✂️ AI Video Editing</h3>
           <p>Captions, music, transitions and clean cuts, polished with AI tools so your videos look their best.</p>
         </article>
       </div>
     </section>
 
-    <!-- WORK -->
-    <section id="work" class="section">
-      <p class="eyebrow">Selected work</p>
-      <h2>Recent Projects</h2>
-      <div class="work">
-        <article class="work-card">
-          <div class="work-visual site-mock" aria-hidden="true">
-            <div class="bar"><i></i><i></i><i></i></div>
-            <div class="mock-lines"><b></b><b class="short"></b><b class="btnline"></b></div>
-          </div>
-          <div class="work-info">
-            <span class="chip">Website</span>
-            <h3>This Portfolio</h3>
-            <p>Designed and built from scratch: fast, mobile-friendly, and hosted on GitHub Pages.</p>
-          </div>
+    <!-- PAGE 3: WORK -->
+    <section id="work" class="page">
+      <h2 class="hand">Recent projects
+        <svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 60 6, 140 20, 210 8 S 280 12, 296 14"/></svg>
+      </h2>
+      <div class="clips">
+        <article class="clipped">
+          <svg class="clip" viewBox="0 0 30 70" aria-hidden="true"><path d="M8 60 V14 a7 7 0 0 1 14 0 V52 a4 4 0 0 1 -8 0 V20"/></svg>
+          <div class="mock" aria-hidden="true"><i></i><i></i><i></i><b></b><b class="s"></b><b class="btnl"></b></div>
+          <span class="label">website</span>
+          <h3 class="hand">This Portfolio</h3>
+          <p>Designed and built from scratch: fast, mobile-friendly, and hosted on GitHub Pages.</p>
         </article>
-        <article class="work-card next">
-          <div class="work-info">
-            <span class="chip">Coming soon</span>
-            <h3>Your project could be here ✨</h3>
-            <p>New work is on the way. Have something in mind? I'd love to hear about it.</p>
-            <a class="btn btn-small" href="#contact">Get in touch</a>
-          </div>
+        <article class="clipped empty">
+          <span class="label">coming soon</span>
+          <h3 class="hand">Your project could be here ✨</h3>
+          <p>New work is on the way. Have something in mind? I'd love to hear about it.</p>
+          <a class="btn small" href="#contact">Get in touch</a>
         </article>
+      </div>
+      <svg class="doodle star s2" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L24 16 L37 16 L26 24 L30 37 L20 29 L10 37 L14 24 L3 16 L16 16 Z"/></svg>
+    </section>
+
+    <!-- PAGE 4: ABOUT (diary) -->
+    <section id="about" class="page about">
+      <span class="doodle tamil d3" aria-hidden="true">வளர்ச்சி</span>
+      <div class="diary">
+        <p class="date snap">about me ✎</p>
+        <h2 class="hand snap" data-lines="2">Dear reader,
+          <svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 80 20, 150 6, 230 14 S 280 10, 296 12"/></svg>
+        </h2>
+        <p class="snap">From a Bio-Maths student to an engineering student in tech, I've grown a lot along the way. I picked up new skills one step at a time, from voice and stage to design, video and AI, and each step showed me how much is possible when you keep learning.</p>
+        <p class="snap">Now I want to help others do the same: people who want to grow their skills and small businesses that want to grow their reach. If you need something and I can do it, I'll do it with care.</p>
+        <p class="snap">You can ping me on <a href="https://www.linkedin.com/in/niranjana-devi-r-5b63823b9" target="_blank" rel="noopener">LinkedIn</a> or just send me a simple <a href="mailto:niranjanadevi.rn7@gmail.com">email</a>.</p>
+        <p class="sign snap">— Niranjana</p>
+      </div>
+      <div class="about-side">
+        <figure class="polaroid about-photo">
+          <span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
+          <img src="niranjana.jpg" alt="Niranjana Devi R" width="800" height="1000">
+        </figure>
+        <p class="photo-note hand"><svg viewBox="0 0 70 50" aria-hidden="true"><path d="M60 44 C 40 40, 18 30, 12 8 M12 8 l-6 10 M12 8 l10 6"/></svg>that's me, nice to meet you! ✨</p>
+      <ul class="margin-notes">
+        <li><b class="hand">7×</b><span>Tamil elocution winner</span><svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="100" cy="40" rx="96" ry="36"/></svg></li>
+        <li><b class="hand">5</b><span>creative services</span></li>
+        <li><b class="hand">2</b><span>languages: Tamil & English</span></li>
+      </ul>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="section about">
-      <div>
-        <p class="eyebrow">About me</p>
-        <h2>Hi, I'm Niranjana 👋</h2>
-        <p>From a Bio-Maths student to an engineering student in tech, I've grown a lot along the way. I picked up new skills one step at a time, from voice and stage to design, video and AI, and each step showed me how much is possible when you keep learning.</p>
-        <p>Now I want to help others do the same: people who want to grow their skills and small businesses that want to grow their reach. If you need something and I can do it, I'll do it with care.</p>
-        <p>You can ping me on <a href="https://www.linkedin.com/in/niranjana-devi-r-5b63823b9" target="_blank" rel="noopener">LinkedIn</a> or just send me a simple <a href="mailto:niranjanadevi.rn7@gmail.com">email</a>.</p>
+    <!-- PAGE: JOURNEY -->
+    <section id="journey" class="page journey">
+      <h2 class="hand">My journey so far
+        <svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 70 20, 150 4, 220 12 S 280 14, 296 10"/></svg>
+      </h2>
+      <p class="j-sub">every stop taught me something new ✎</p>
+      <div class="j-map">
+        <svg class="j-road" viewBox="0 0 880 800" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M150 57 C 270 10, 320 100, 440 57 S 620 10, 730 57 C 1010 100, 1010 300, 730 337 S 550 290, 440 337 S 260 380, 150 337 C -130 380, -130 580, 150 617 S 330 660, 440 617 S 620 570, 730 617"/>
+        </svg>
+        <ol class="j-stops">
+        <li class="j-stop " style="--x:17.045%;--y:2.500%">
+          <span class="j-dot" style="--ic:#2E9E62;--bg:#DDF3E5"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42 V20 L24 8 L42 20 V42 Z M18 42 V30 H30 V42 M24 8 V2 L32 5 L24 7"/></svg></span>
+          <h3 class="hand">Government school student</h3><p>where it all began</p>
+        </li>
+        <li class="j-stop " style="--x:50.000%;--y:2.500%">
+          <span class="j-dot" style="--ic:#2F6FD1;--bg:#DCE8FB"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18 L24 9 L42 18 L24 27 Z M12 21 V32 C 18 38, 30 38, 36 32 V21 M42 18 V30"/></svg></span>
+          <h3 class="hand">Bio-Maths student</h3><p>my love for learning grew here</p>
+        </li>
+        <li class="j-stop " style="--x:82.955%;--y:2.500%">
+          <span class="j-dot" style="--ic:#C8643B;--bg:#FCE3D6"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="6" width="14" height="24" rx="7"/><path d="M10 24a14 14 0 0 0 28 0M24 38v6M17 44h14"/></svg></span>
+          <h3 class="hand">On stage, in Tamil</h3><p>7× elocution winner · love for Tamil literature</p>
+        </li>
+        <li class="j-stop " style="--x:82.955%;--y:37.500%">
+          <span class="j-dot" style="--ic:#7A4FD0;--bg:#ECE3FB"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 h4 M14 16 v16 M20 10 v28 M26 18 v12 M32 12 v24 M38 20 v8 M42 24 h2"/></svg></span>
+          <h3 class="hand">Found my voice</h3><p>fell in love with Tamil voice-overs</p>
+        </li>
+        <li class="j-stop j-detour" style="--x:50.000%;--y:46.750%">
+          <span class="j-dot" style="--ic:#B07A3E;--bg:#F5E8D6"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="15" cy="15" r="4"/><circle cx="24" cy="11" r="4"/><circle cx="33" cy="15" r="4"/><circle cx="38" cy="24" r="3.5"/><path d="M24 22 c-8 0-13 9-12 14 1 5 7 5 12 3 5 2 11 2 12-3 1-5-4-14-12-14z"/></svg></span>
+          <h3 class="hand">Dreamed of being a vet 🐾</h3><p>a road I didn't get 🍃</p>
+        </li>
+        <li class="j-stop " style="--x:17.045%;--y:37.500%">
+          <span class="j-dot" style="--ic:#1F8A9E;--bg:#D9F1F4"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="3"/><path d="M2 40 H46 M17 18 l-5 4 5 4 M31 18 l5 4 -5 4 M26 16 l-4 12"/></svg></span>
+          <h3 class="hand">Engineering in AI &amp; DS</h3><p>Sri Krishna College of Engineering &amp; Technology</p>
+        </li>
+        <li class="j-stop " style="--x:17.045%;--y:72.500%">
+          <span class="j-dot" style="--ic:#D6457A;--bg:#FBE0EA"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="26" rx="3"/><path d="M6 12 L11 4 L42 7 L38 12 M20 20 L30 25 L20 30 Z"/></svg></span>
+          <h3 class="hand">Intern @ Shri Pro Craft</h3><p>AI video, voice-overs, design &amp; automation</p>
+        </li>
+        <li class="j-stop j-now" style="--x:50.000%;--y:72.500%">
+          <span class="j-dot" style="--ic:#C99A1A;--bg:#FFF1A8"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 L28 18 L41 18 L30 26 L34 39 L24 31 L14 39 L18 26 L7 18 L20 18 Z"/></svg></span>
+          <h3 class="hand">Freelance creator</h3><p>helping people &amp; small businesses grow</p>
+        </li>
+        <li class="j-stop j-next" style="--x:82.955%;--y:72.500%">
+          <span class="j-dot" style="--ic:#5E5A63;--bg:#EEEBE6"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 16a7 7 0 1 1 9 7c-2 1-3 3-3 5v2 M24 36v1"/></svg></span>
+          <h3 class="hand">What's next?</h3><p>still writing this page… ✎</p>
+        </li>
+        </ol>
       </div>
-      <ul class="stats">
-        <li><b>7×</b><span>Tamil elocution winner</span></li>
-        <li><b>5</b><span>creative services</span></li>
-        <li><b>2</b><span>languages: Tamil & English</span></li>
+    </section>
+
+    <!-- PAGE 5: PROCESS (checklist) -->
+    <section class="page">
+      <h2 class="hand">How it works
+        <svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 70 8, 130 20, 200 10 S 270 14, 296 12"/></svg>
+      </h2>
+      <ul class="checklist">
+        <li><svg class="box" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="4"/><path class="tick" d="M10 21 L17 28 L31 11"/></svg>
+          <div><h3 class="hand">Reach out</h3><p>Message me on LinkedIn, email or WhatsApp, whichever is easiest for you.</p></div></li>
+        <li><svg class="box" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="4"/><path class="tick" d="M10 21 L17 28 L31 11"/></svg>
+          <div><h3 class="hand">Plan</h3><p>We talk about what you need, and I share the idea, timeline and price.</p></div></li>
+        <li><svg class="box" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="4"/><path class="tick" d="M10 21 L17 28 L31 11"/></svg>
+          <div><h3 class="hand">Create</h3><p>I make it and share previews, and you tell me what to change.</p></div></li>
+        <li><svg class="box" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="4"/><path class="tick" d="M10 21 L17 28 L31 11"/></svg>
+          <div><h3 class="hand">Deliver</h3><p>You get the final files or a live website, with support after delivery.</p></div></li>
       </ul>
     </section>
 
-    <!-- PROCESS -->
-    <section class="section">
-      <p class="eyebrow">How it works</p>
-      <h2>Simple, from start to finish</h2>
-      <ol class="steps">
-        <li><b>01</b><h3>Reach out</h3><p>Message me on LinkedIn, email or WhatsApp, whichever is easiest for you.</p></li>
-        <li><b>02</b><h3>Plan</h3><p>We talk about what you need, and I share the idea, timeline and price.</p></li>
-        <li><b>03</b><h3>Create</h3><p>I make it and share previews, and you tell me what to change.</p></li>
-        <li><b>04</b><h3>Deliver</h3><p>You get the final files or a live website, with support after delivery.</p></li>
-      </ol>
+    <!-- PAGE 6: CONTACT -->
+    <section id="contact" class="page contact">
+      <span class="doodle tamil d4" aria-hidden="true">கலை</span>
+      <h2 class="hand">Let's create something together.
+        <svg class="scribble" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 90 22, 180 4, 270 14 S 370 10, 396 12"/></svg>
+      </h2>
+      <p class="lead">Have an idea for a video, poster, voice-over or website? Reach out in whichever way suits you, and I'll get back to you soon.</p>
+      <div class="torn">
+        <a href="https://www.linkedin.com/in/niranjana-devi-r-5b63823b9" target="_blank" rel="noopener"><span class="hand">LinkedIn</span><b>Niranjana Devi R</b></a>
+        <a href="mailto:niranjanadevi.rn7@gmail.com?subject=Hello%20Niranjana"><span class="hand">Email</span><b>niranjanadevi.rn7@gmail.com</b></a>
+        <a href="https://wa.me/919789336134" target="_blank" rel="noopener"><span class="hand">WhatsApp</span><b>+91 97893 36134</b></a>
+      </div>
+      <p class="ps hand">P.S. I reply faster than you think 😊</p>
+      <footer class="foot">
+        <p>© 2026 Niranjana Devi R · Coimbatore, Tamil Nadu</p>
+        <p class="hand">designed &amp; built by me ✨</p>
+      </footer>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <p class="eyebrow">Contact</p>
-      <h2>Let's create something together.</h2>
-      <p class="lead">Have an idea for a video, poster, voice-over or website? Reach out in whichever way suits you, and I'll get back to you soon.</p>
-      <div class="contact-grid">
-        <a class="contact-card" href="https://www.linkedin.com/in/niranjana-devi-r-5b63823b9" target="_blank" rel="noopener">
-          <span>LinkedIn</span><b>Niranjana Devi R</b>
-        </a>
-        <a class="contact-card" href="mailto:niranjanadevi.rn7@gmail.com?subject=Hello%20Niranjana">
-          <span>Email</span><b>niranjanadevi.rn7@gmail.com</b>
-        </a>
-        <a class="contact-card" href="https://wa.me/919789336134" target="_blank" rel="noopener">
-          <span>WhatsApp</span><b>+91 97893 36134</b>
-        </a>
-      </div>
-    </section>
   </main>
 
-  <footer class="footer">
-    <p>© 2026 Niranjana Devi R · Coimbatore, Tamil Nadu</p>
-    <p class="small">Designed & built by me ✨</p>
-  </footer>
-
   <script>
-    // Twinkling glitter in the background (decorative only)
     (function () {
-      var box = document.querySelector('.glitter');
-      var n = window.innerWidth < 700 ? 45 : 90;
-      for (var i = 0; i < n; i++) {
-        var s = document.createElement('i');
-        var size = Math.random() * 3 + 1.5;
-        s.style.left = Math.random() * 100 + '%';
-        s.style.top = Math.random() * 100 + '%';
-        s.style.width = s.style.height = size + 'px';
-        s.style.animationDelay = (Math.random() * 6).toFixed(2) + 's';
-        s.style.animationDuration = (Math.random() * 3 + 2.5).toFixed(2) + 's';
-        if (Math.random() > 0.8) s.className = 'star';
-        box.appendChild(s);
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+
+      // Sit handwriting exactly on the ruled lines
+      function relTop(el, page) { var y = 0; while (el && el !== page) { y += el.offsetTop; el = el.offsetParent; } return y; }
+      function snapAll() {
+        var cs = getComputedStyle(document.documentElement);
+        var sp = parseFloat(cs.getPropertyValue('--line')) || 34;
+        var off = 22;
+        document.querySelectorAll('.page').forEach(function (page) {
+          page.querySelectorAll('.snap').forEach(function (el) {
+            el.style.translate = '0px 0px';
+            var probe = document.createElement('span');
+            probe.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline';
+            el.insertBefore(probe, el.firstChild);
+            var base = relTop(probe, page);
+            probe.remove();
+            var k = Math.ceil((base + 4 - off - (sp - 1)) / sp - 0.15);
+            var target = off + (sp - 1) + k * sp - 4;
+            el.style.translate = '0px ' + (target - base) + 'px';
+          });
+        });
       }
+      (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(snapAll);
+      window.addEventListener('resize', function () { clearTimeout(window.__snapT); window.__snapT = setTimeout(snapAll, 120); });
+
+      // Pencil underlines, ticks and page entrances when they come into view
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.25 });
+      document.querySelectorAll('.page, .checklist li').forEach(function (el) { io.observe(el); });
+
+      // Page flip when using the index tabs
+      var flip = document.querySelector('.flip');
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function (ev) {
+          var target = document.querySelector(a.getAttribute('href'));
+          if (!target) return;
+          ev.preventDefault();
+          if (reduce) { target.scrollIntoView(); return; }
+          flip.classList.remove('go'); void flip.offsetWidth; flip.classList.add('go');
+          setTimeout(function () { target.scrollIntoView({ behavior: 'instant', block: 'start' }); }, 380);
+          setTimeout(function () { flip.classList.remove('go'); }, 900);
+          history.replaceState(null, '', a.getAttribute('href'));
+        });
+      });
+
+      // Highlight the tab of the page in view
+      var tabs = document.querySelectorAll('.tab');
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            tabs.forEach(function (t) { t.classList.toggle('active', t.getAttribute('href') === '#' + e.target.id); });
+          }
+        });
+      }, { threshold: 0.5 });
+      document.querySelectorAll('section[id]').forEach(function (s) { spy.observe(s); });
     })();
   </script>
 </body>
